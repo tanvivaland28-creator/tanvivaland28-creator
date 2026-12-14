@@ -27,7 +27,7 @@ I enjoy learning new technologies, building projects, and turning creative ideas
 - HTML
 - CSS
 - PHP
-- Python 
+- Python
 
 **Database & Tools**
 
@@ -47,11 +47,13 @@ I enjoy learning new technologies, building projects, and turning creative ideas
 ### 🚀 My Projects
 
 **1. VIRASAT – The Art of Tradition**
+
 - A heritage-inspired website promoting traditional Indian arts and crafts.
 - Built using PHP, MySQL, HTML and CSS.
 - Includes product browsing, user registration, login and shopping cart functionality.
 
 **2. FlavorHub**
+
 - A food and restaurant web application.
 - Developed using Python and Django.
 - Features restaurant listings, user authentication, cart and ordering functionality.
@@ -60,9 +62,13 @@ I enjoy learning new technologies, building projects, and turning creative ideas
 
 ### 🌐 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile
-- 📧 Email: Add your professional email
-- 🐙 GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+**Name:** Tanvi Valand
+
+**Email ID:** [tanvivaland28@gmail.com](mailto:tanvivaland28@gmail.com)
+
+**GitHub ID:** [tanvivaland28-creator](https://github.com/tanvivaland28-creator)
+
+**LinkedIn:** [Tanvi Valand](https://www.linkedin.com/in/tanvi-valand-9b83b0331/)
 
 ---
 
@@ -74,4 +80,10 @@ I enjoy learning new technologies, building projects, and turning creative ideas
 
 ---
 
-⭐ Thanks for visiting my profile!
+<p align="center">
+  ✨ Learning | Creating | Growing ✨
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! ⭐
+</p>
